@@ -1416,5 +1416,22 @@
   "crossSessionMessageDesc": "允許 Agent 向你的其他對話傳送訊息。關閉後，輸入框的 @@ 對話提及與投遞功能會同時停用。",
   "crossSessionMessageDisabledBanner": "跨對話訊息已關閉，輸入框的 @@ 對話提及不可用。",
   "crossSessionMessageResume": "重新開啟",
-  "crossSessionMessageUpdateFailed": "跨對話訊息設定更新失敗"
+  "crossSessionMessageUpdateFailed": "跨對話訊息設定更新失敗",
+  "claudeSubscriptions": {
+    "title": "Claude 訂閱帳號",
+    "description": "建立彼此隔離的 Claude Code 登入設定檔。AionCore 會為新的 Claude 工作階段使用切換池中第一個已啟用的設定檔。",
+    "accountName": "帳號名稱",
+    "add": "新增帳號",
+    "enabled": "已啟用",
+    "pool": "切換池",
+    "delete": "刪除",
+    "deleteAccount": "刪除帳號",
+    "loadFailed": "無法載入 Claude 帳號",
+    "saveFailed": "無法儲存 Claude 帳號",
+    "deleteFailed": "無法刪除 Claude 帳號",
+    "loginCommand": "將 CLAUDE_CONFIG_DIR 設為此資料夾，然後在終端機中執行 claude auth login。",
+    "signedIn": "已登入",
+    "notSignedIn": "未登入",
+    "poolNeedsSignIn": "請先登入此帳號，再將其加入切換池。"
+  }
 }

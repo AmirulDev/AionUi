@@ -1416,5 +1416,22 @@
   "crossSessionMessageDesc": "エージェントが他の会話にメッセージを送れるようにします。オフにすると入力欄の @@ 会話メンションも無効になります。",
   "crossSessionMessageDisabledBanner": "会話間メッセージはオフです。入力欄の @@ 会話メンションは使用できません。",
   "crossSessionMessageResume": "再度オンにする",
-  "crossSessionMessageUpdateFailed": "会話間メッセージ設定の更新に失敗しました"
+  "crossSessionMessageUpdateFailed": "会話間メッセージ設定の更新に失敗しました",
+  "claudeSubscriptions": {
+    "title": "Claude サブスクリプションアカウント",
+    "description": "分離された Claude Code のログインプロファイルを作成します。AionCore は新しい Claude セッションに、切り替えプール内で最初に有効なプロファイルを使用します。",
+    "accountName": "アカウント名",
+    "add": "アカウントを追加",
+    "enabled": "有効",
+    "pool": "切り替えプール",
+    "delete": "削除",
+    "deleteAccount": "アカウントを削除",
+    "loadFailed": "Claude アカウントを読み込めませんでした",
+    "saveFailed": "Claude アカウントを保存できませんでした",
+    "deleteFailed": "Claude アカウントを削除できませんでした",
+    "loginCommand": "CLAUDE_CONFIG_DIR をこのフォルダーに設定してから、ターミナルで claude auth login を実行してください。",
+    "signedIn": "サインイン済み",
+    "notSignedIn": "未サインイン",
+    "poolNeedsSignIn": "切り替えプールに追加する前に、このアカウントにサインインしてください。"
+  }
 }

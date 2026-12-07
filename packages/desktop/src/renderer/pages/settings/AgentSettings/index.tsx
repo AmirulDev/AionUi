@@ -7,11 +7,13 @@
 import React from 'react';
 import AgentModalContent from '@/renderer/components/settings/SettingsModal/contents/AgentModalContent';
 import SettingsPageWrapper from '../components/SettingsPageWrapper';
+import ClaudeSubscriptionAccounts from './ClaudeSubscriptionAccounts';
 
 const AgentSettings: React.FC = () => {
   return (
     <SettingsPageWrapper>
       <AgentModalContent />
+      <ClaudeSubscriptionAccounts />
     </SettingsPageWrapper>
   );
 };

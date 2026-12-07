@@ -1414,5 +1414,22 @@
   "crossSessionMessageDesc": "Let agents send messages to your other conversations. Turning this off also disables the @@ conversation mention in the input box.",
   "crossSessionMessageDisabledBanner": "Cross-conversation messages are off, so the @@ conversation mention is unavailable.",
   "crossSessionMessageResume": "Turn back on",
-  "crossSessionMessageUpdateFailed": "Failed to update the cross-conversation message setting"
+  "crossSessionMessageUpdateFailed": "Failed to update the cross-conversation message setting",
+  "claudeSubscriptions": {
+    "title": "Claude subscription accounts",
+    "description": "Create isolated Claude Code login profiles. AionCore uses the first enabled profile in the pool for new Claude sessions.",
+    "accountName": "Account name",
+    "add": "Add account",
+    "enabled": "Enabled",
+    "pool": "Failover pool",
+    "delete": "Delete",
+    "deleteAccount": "Delete account",
+    "loadFailed": "Could not load Claude accounts",
+    "saveFailed": "Could not save Claude account",
+    "deleteFailed": "Could not delete Claude account",
+    "loginCommand": "Set CLAUDE_CONFIG_DIR to this folder, then run claude auth login in your terminal.",
+    "signedIn": "Signed in",
+    "notSignedIn": "Not signed in",
+    "poolNeedsSignIn": "Sign in to this account before adding it to the failover pool."
+  }
 }

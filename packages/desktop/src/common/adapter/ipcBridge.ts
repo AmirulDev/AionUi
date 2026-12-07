@@ -1115,6 +1115,30 @@ export const mode = {
   detectProtocol: httpPost<ProtocolDetectionResponse, ProtocolDetectionRequest>('/api/providers/detect-protocol'),
 };
 
+export type ClaudeSubscriptionAccount = {
+  id: string;
+  label: string;
+  profile_directory: string;
+  signed_in: boolean;
+  in_pool: boolean;
+  enabled: boolean;
+  blocked_until: number | null;
+  created_at: number;
+};
+
+export const claudeSubscriptions = {
+  list: httpGet<ClaudeSubscriptionAccount[], void>('/api/claude-subscriptions/accounts'),
+  create: httpPost<ClaudeSubscriptionAccount, { label: string }>('/api/claude-subscriptions/accounts'),
+  update: httpPatch<ClaudeSubscriptionAccount, { id: string; label?: string; in_pool?: boolean; enabled?: boolean }>(
+    (p) => `/api/claude-subscriptions/accounts/${p.id}`,
+    (p) => {
+      const { id: _id, ...body } = p;
+      return body;
+    }
+  ),
+  delete: httpDelete<void, { id: string }>((p) => `/api/claude-subscriptions/accounts/${p.id}`),
+};
+
 // ---------------------------------------------------------------------------
 // ACP Conversation — routed to /api/agents/* + conversation routes
 // ---------------------------------------------------------------------------

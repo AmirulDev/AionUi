@@ -1416,5 +1416,22 @@
   "crossSessionMessageDesc": "에이전트가 다른 대화로 메시지를 보낼 수 있게 합니다. 끄면 입력창의 @@ 대화 멘션도 비활성화됩니다.",
   "crossSessionMessageDisabledBanner": "대화 간 메시지가 꺼져 있어 입력창의 @@ 대화 멘션을 사용할 수 없습니다.",
   "crossSessionMessageResume": "다시 켜기",
-  "crossSessionMessageUpdateFailed": "대화 간 메시지 설정 업데이트에 실패했습니다"
+  "crossSessionMessageUpdateFailed": "대화 간 메시지 설정 업데이트에 실패했습니다",
+  "claudeSubscriptions": {
+    "title": "Claude 구독 계정",
+    "description": "분리된 Claude Code 로그인 프로필을 만듭니다. AionCore는 새 Claude 세션에 전환 풀에서 처음 활성화된 프로필을 사용합니다.",
+    "accountName": "계정 이름",
+    "add": "계정 추가",
+    "enabled": "사용",
+    "pool": "전환 풀",
+    "delete": "삭제",
+    "deleteAccount": "계정 삭제",
+    "loadFailed": "Claude 계정을 불러오지 못했습니다",
+    "saveFailed": "Claude 계정을 저장하지 못했습니다",
+    "deleteFailed": "Claude 계정을 삭제하지 못했습니다",
+    "loginCommand": "CLAUDE_CONFIG_DIR을 이 폴더로 설정한 다음 터미널에서 claude auth login을 실행하세요.",
+    "signedIn": "로그인됨",
+    "notSignedIn": "로그인 안 됨",
+    "poolNeedsSignIn": "전환 풀에 추가하기 전에 이 계정에 로그인하세요."
+  }
 }

@@ -1417,5 +1417,22 @@
   "crossSessionMessageDesc": "Permite que agentes enviem mensagens para suas outras conversas. Desativar também desliga a menção @@ na caixa de entrada.",
   "crossSessionMessageDisabledBanner": "As mensagens entre conversas estão desativadas, a menção @@ não está disponível.",
   "crossSessionMessageResume": "Ativar novamente",
-  "crossSessionMessageUpdateFailed": "Falha ao atualizar a configuração de mensagens entre conversas"
+  "crossSessionMessageUpdateFailed": "Falha ao atualizar a configuração de mensagens entre conversas",
+  "claudeSubscriptions": {
+    "title": "Contas de assinatura do Claude",
+    "description": "Crie perfis de login isolados do Claude Code. O AionCore usa o primeiro perfil ativado do grupo de alternância para novas sessões do Claude.",
+    "accountName": "Nome da conta",
+    "add": "Adicionar conta",
+    "enabled": "Ativada",
+    "pool": "Grupo de alternância",
+    "delete": "Excluir",
+    "deleteAccount": "Excluir conta",
+    "loadFailed": "Não foi possível carregar as contas do Claude",
+    "saveFailed": "Não foi possível salvar a conta do Claude",
+    "deleteFailed": "Não foi possível excluir a conta do Claude",
+    "loginCommand": "Defina CLAUDE_CONFIG_DIR para esta pasta e execute claude auth login no terminal.",
+    "signedIn": "Conectada",
+    "notSignedIn": "Não conectada",
+    "poolNeedsSignIn": "Entre nesta conta antes de adicioná-la ao grupo de alternância."
+  }
 }

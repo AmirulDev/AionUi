@@ -1415,5 +1415,22 @@
   "crossSessionMessageDesc": "允许 Agent 向你的其他会话发送消息。关闭后，输入框的 @@ 会话提及与投递能力同时停用。",
   "crossSessionMessageDisabledBanner": "跨会话消息已关闭，输入框的 @@ 会话提及不可用。",
   "crossSessionMessageResume": "重新开启",
-  "crossSessionMessageUpdateFailed": "跨会话消息设置更新失败"
+  "crossSessionMessageUpdateFailed": "跨会话消息设置更新失败",
+  "claudeSubscriptions": {
+    "title": "Claude 订阅账号",
+    "description": "创建相互隔离的 Claude Code 登录配置。AionCore 会为新的 Claude 会话使用切换池中第一个已启用的配置。",
+    "accountName": "账号名称",
+    "add": "添加账号",
+    "enabled": "已启用",
+    "pool": "切换池",
+    "delete": "删除",
+    "deleteAccount": "删除账号",
+    "loadFailed": "无法加载 Claude 账号",
+    "saveFailed": "无法保存 Claude 账号",
+    "deleteFailed": "无法删除 Claude 账号",
+    "loginCommand": "将 CLAUDE_CONFIG_DIR 设置为此文件夹，然后在终端中运行 claude auth login。",
+    "signedIn": "已登录",
+    "notSignedIn": "未登录",
+    "poolNeedsSignIn": "请先登录此账号，再将其加入切换池。"
+  }
 }

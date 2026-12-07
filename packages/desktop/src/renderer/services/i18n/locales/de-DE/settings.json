@@ -1414,5 +1414,22 @@
   "crossSessionMessageDesc": "Erlaubt Agenten, Nachrichten an Ihre anderen Unterhaltungen zu senden. Beim Ausschalten wird auch die @@-Erwähnung im Eingabefeld deaktiviert.",
   "crossSessionMessageDisabledBanner": "Nachrichten zwischen Unterhaltungen sind aus, die @@-Erwähnung ist nicht verfügbar.",
   "crossSessionMessageResume": "Wieder einschalten",
-  "crossSessionMessageUpdateFailed": "Einstellung konnte nicht aktualisiert werden"
+  "crossSessionMessageUpdateFailed": "Einstellung konnte nicht aktualisiert werden",
+  "claudeSubscriptions": {
+    "title": "Claude-Abonnementkonten",
+    "description": "Erstellen Sie getrennte Claude-Code-Anmeldeprofile. AionCore verwendet für neue Claude-Sitzungen das erste aktivierte Profil im Wechselpool.",
+    "accountName": "Kontoname",
+    "add": "Konto hinzufügen",
+    "enabled": "Aktiviert",
+    "pool": "Wechselpool",
+    "delete": "Löschen",
+    "deleteAccount": "Konto löschen",
+    "loadFailed": "Claude-Konten konnten nicht geladen werden",
+    "saveFailed": "Claude-Konto konnte nicht gespeichert werden",
+    "deleteFailed": "Claude-Konto konnte nicht gelöscht werden",
+    "loginCommand": "Setzen Sie CLAUDE_CONFIG_DIR auf diesen Ordner und führen Sie dann claude auth login im Terminal aus.",
+    "signedIn": "Angemeldet",
+    "notSignedIn": "Nicht angemeldet",
+    "poolNeedsSignIn": "Melden Sie sich bei diesem Konto an, bevor Sie es zum Wechselpool hinzufügen."
+  }
 }

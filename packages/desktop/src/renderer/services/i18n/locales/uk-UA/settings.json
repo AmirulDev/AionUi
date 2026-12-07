@@ -1429,5 +1429,22 @@
   "crossSessionMessageDesc": "Дозволяє агентам надсилати повідомлення до ваших інших розмов. Вимкнення також відключає згадку @@ у полі введення.",
   "crossSessionMessageDisabledBanner": "Повідомлення між розмовами вимкнено, згадка @@ недоступна.",
   "crossSessionMessageResume": "Увімкнути знову",
-  "crossSessionMessageUpdateFailed": "Не вдалося оновити налаштування повідомлень між розмовами"
+  "crossSessionMessageUpdateFailed": "Не вдалося оновити налаштування повідомлень між розмовами",
+  "claudeSubscriptions": {
+    "title": "Облікові записи підписки Claude",
+    "description": "Створюйте ізольовані профілі входу Claude Code. Для нових сеансів Claude AionCore використовує перший увімкнений профіль із пулу перемикання.",
+    "accountName": "Назва облікового запису",
+    "add": "Додати обліковий запис",
+    "enabled": "Увімкнено",
+    "pool": "Пул перемикання",
+    "delete": "Видалити",
+    "deleteAccount": "Видалити обліковий запис",
+    "loadFailed": "Не вдалося завантажити облікові записи Claude",
+    "saveFailed": "Не вдалося зберегти обліковий запис Claude",
+    "deleteFailed": "Не вдалося видалити обліковий запис Claude",
+    "loginCommand": "Вкажіть цю папку в CLAUDE_CONFIG_DIR, а потім виконайте в терміналі claude auth login.",
+    "signedIn": "Вхід виконано",
+    "notSignedIn": "Вхід не виконано",
+    "poolNeedsSignIn": "Увійдіть у цей обліковий запис, перш ніж додавати його до пулу перемикання."
+  }
 }

@@ -1414,5 +1414,22 @@
   "crossSessionMessageDesc": "Permet aux agents d'envoyer des messages à vos autres conversations. La désactivation coupe aussi la mention @@ dans la zone de saisie.",
   "crossSessionMessageDisabledBanner": "Les messages entre conversations sont désactivés, la mention @@ est indisponible.",
   "crossSessionMessageResume": "Réactiver",
-  "crossSessionMessageUpdateFailed": "Échec de la mise à jour du réglage des messages entre conversations"
+  "crossSessionMessageUpdateFailed": "Échec de la mise à jour du réglage des messages entre conversations",
+  "claudeSubscriptions": {
+    "title": "Comptes d'abonnement Claude",
+    "description": "Créez des profils de connexion Claude Code isolés. AionCore utilise le premier profil activé du pool de basculement pour les nouvelles sessions Claude.",
+    "accountName": "Nom du compte",
+    "add": "Ajouter un compte",
+    "enabled": "Activé",
+    "pool": "Pool de basculement",
+    "delete": "Supprimer",
+    "deleteAccount": "Supprimer le compte",
+    "loadFailed": "Impossible de charger les comptes Claude",
+    "saveFailed": "Impossible d'enregistrer le compte Claude",
+    "deleteFailed": "Impossible de supprimer le compte Claude",
+    "loginCommand": "Définissez CLAUDE_CONFIG_DIR sur ce dossier, puis exécutez claude auth login dans un terminal.",
+    "signedIn": "Connecté",
+    "notSignedIn": "Non connecté",
+    "poolNeedsSignIn": "Connectez-vous à ce compte avant de l'ajouter au pool de basculement."
+  }
 }

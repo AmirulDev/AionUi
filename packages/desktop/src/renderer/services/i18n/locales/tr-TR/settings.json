@@ -1414,5 +1414,22 @@
   "crossSessionMessageDesc": "Aracıların diğer sohbetlerinize mesaj göndermesine izin verir. Kapatmak giriş alanındaki @@ sohbet etiketini de devre dışı bırakır.",
   "crossSessionMessageDisabledBanner": "Sohbetler arası mesajlar kapalı, @@ sohbet etiketi kullanılamıyor.",
   "crossSessionMessageResume": "Yeniden aç",
-  "crossSessionMessageUpdateFailed": "Sohbetler arası mesaj ayarı güncellenemedi"
+  "crossSessionMessageUpdateFailed": "Sohbetler arası mesaj ayarı güncellenemedi",
+  "claudeSubscriptions": {
+    "title": "Claude abonelik hesapları",
+    "description": "Ayrı Claude Code oturum profilleri oluşturun. AionCore, yeni Claude oturumları için geçiş havuzundaki ilk etkin profili kullanır.",
+    "accountName": "Hesap adı",
+    "add": "Hesap ekle",
+    "enabled": "Etkin",
+    "pool": "Geçiş havuzu",
+    "delete": "Sil",
+    "deleteAccount": "Hesabı sil",
+    "loadFailed": "Claude hesapları yüklenemedi",
+    "saveFailed": "Claude hesabı kaydedilemedi",
+    "deleteFailed": "Claude hesabı silinemedi",
+    "loginCommand": "CLAUDE_CONFIG_DIR değerini bu klasöre ayarlayıp terminalde claude auth login komutunu çalıştırın.",
+    "signedIn": "Oturum açık",
+    "notSignedIn": "Oturum açılmadı",
+    "poolNeedsSignIn": "Geçiş havuzuna eklemeden önce bu hesapta oturum açın."
+  }
 }

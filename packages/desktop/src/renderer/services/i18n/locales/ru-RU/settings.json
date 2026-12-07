@@ -1428,5 +1428,22 @@
   "crossSessionMessageDesc": "Разрешить агентам отправлять сообщения в ваши другие беседы. При отключении также отключается упоминание @@ в поле ввода.",
   "crossSessionMessageDisabledBanner": "Сообщения между беседами отключены, упоминание @@ недоступно.",
   "crossSessionMessageResume": "Включить снова",
-  "crossSessionMessageUpdateFailed": "Не удалось обновить настройку сообщений между беседами"
+  "crossSessionMessageUpdateFailed": "Не удалось обновить настройку сообщений между беседами",
+  "claudeSubscriptions": {
+    "title": "Аккаунты подписки Claude",
+    "description": "Создавайте изолированные профили входа Claude Code. Для новых сеансов Claude AionCore использует первый включённый профиль из пула переключения.",
+    "accountName": "Название аккаунта",
+    "add": "Добавить аккаунт",
+    "enabled": "Включён",
+    "pool": "Пул переключения",
+    "delete": "Удалить",
+    "deleteAccount": "Удалить аккаунт",
+    "loadFailed": "Не удалось загрузить аккаунты Claude",
+    "saveFailed": "Не удалось сохранить аккаунт Claude",
+    "deleteFailed": "Не удалось удалить аккаунт Claude",
+    "loginCommand": "Укажите эту папку в CLAUDE_CONFIG_DIR, затем выполните в терминале claude auth login.",
+    "signedIn": "Вход выполнен",
+    "notSignedIn": "Вход не выполнен",
+    "poolNeedsSignIn": "Войдите в этот аккаунт, прежде чем добавлять его в пул переключения."
+  }
 }
