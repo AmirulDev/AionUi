@@ -1431,5 +1431,13 @@
     "signedIn": "Signed in",
     "notSignedIn": "Not signed in",
     "poolNeedsSignIn": "Sign in to this account before adding it to the failover pool."
+  },
+  "codexSubscriptions": {
+    "title": "Codex subscription accounts",
+    "description": "Create isolated Codex CLI login profiles (ChatGPT plans). AionCore uses the first enabled profile in the pool for new Codex sessions and switches to the next one when an account reaches its usage limit.",
+    "loginCommand": "Set CODEX_HOME to this folder, then run codex login in your terminal.",
+    "loadFailed": "Could not load Codex accounts",
+    "saveFailed": "Could not save Codex account",
+    "deleteFailed": "Could not delete Codex account"
   }
 }

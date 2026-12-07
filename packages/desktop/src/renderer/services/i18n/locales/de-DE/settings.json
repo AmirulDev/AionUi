@@ -1431,5 +1431,13 @@
     "signedIn": "Angemeldet",
     "notSignedIn": "Nicht angemeldet",
     "poolNeedsSignIn": "Melden Sie sich bei diesem Konto an, bevor Sie es zum Wechselpool hinzufügen."
+  },
+  "codexSubscriptions": {
+    "title": "Codex-Abonnementkonten",
+    "description": "Erstellen Sie isolierte Codex-CLI-Anmeldeprofile (ChatGPT-Tarife). AionCore verwendet für neue Codex-Sitzungen das erste aktivierte Profil im Pool und wechselt zum nächsten, wenn ein Konto sein Nutzungslimit erreicht.",
+    "loginCommand": "Setzen Sie CODEX_HOME auf diesen Ordner und führen Sie dann codex login im Terminal aus.",
+    "loadFailed": "Codex-Konten konnten nicht geladen werden",
+    "saveFailed": "Codex-Konto konnte nicht gespeichert werden",
+    "deleteFailed": "Codex-Konto konnte nicht gelöscht werden"
   }
 }

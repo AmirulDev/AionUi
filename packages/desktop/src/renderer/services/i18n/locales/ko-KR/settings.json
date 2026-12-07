@@ -1433,5 +1433,13 @@
     "signedIn": "로그인됨",
     "notSignedIn": "로그인 안 됨",
     "poolNeedsSignIn": "전환 풀에 추가하기 전에 이 계정에 로그인하세요."
+  },
+  "codexSubscriptions": {
+    "title": "Codex 구독 계정",
+    "description": "서로 분리된 Codex CLI 로그인 프로필(ChatGPT 요금제)을 만듭니다. AionCore는 새 Codex 세션에 풀에서 처음으로 활성화된 프로필을 사용하고, 계정이 사용량 한도에 도달하면 다음 프로필로 전환합니다.",
+    "loginCommand": "CODEX_HOME을 이 폴더로 설정한 다음 터미널에서 codex login을 실행하세요.",
+    "loadFailed": "Codex 계정을 불러오지 못했습니다",
+    "saveFailed": "Codex 계정을 저장하지 못했습니다",
+    "deleteFailed": "Codex 계정을 삭제하지 못했습니다"
   }
 }

@@ -11,6 +11,8 @@ import type { ClaudeSubscriptionAccount } from '@/common/adapter/ipcBridge';
 
 const list = vi.fn();
 const update = vi.fn();
+const codexList = vi.fn();
+const codexUpdate = vi.fn();
 
 vi.mock('@/common', () => ({
   ipcBridge: {
@@ -18,6 +20,12 @@ vi.mock('@/common', () => ({
       list: { invoke: () => list() },
       create: { invoke: vi.fn() },
       update: { invoke: (params: unknown) => update(params) },
+      delete: { invoke: vi.fn() },
+    },
+    codexSubscriptions: {
+      list: { invoke: () => codexList() },
+      create: { invoke: vi.fn() },
+      update: { invoke: (params: unknown) => codexUpdate(params) },
       delete: { invoke: vi.fn() },
     },
   },
@@ -50,6 +58,9 @@ describe('ClaudeSubscriptionAccounts', () => {
     list.mockReset();
     update.mockReset();
     update.mockResolvedValue(undefined);
+    codexList.mockReset();
+    codexUpdate.mockReset();
+    codexUpdate.mockResolvedValue(undefined);
   });
 
   it('blocks adding a signed-out account to the pool and explains why', async () => {
@@ -87,5 +98,17 @@ describe('ClaudeSubscriptionAccounts', () => {
     list.mockResolvedValue([account({ signed_in: true })]);
     window.dispatchEvent(new Event('focus'));
     expect(await screen.findByText('settings.claudeSubscriptions.signedIn')).toBeInTheDocument();
+  });
+
+  it('manages the Codex pool through the Codex API with Codex wording', async () => {
+    codexList.mockResolvedValue([account({ id: 'cx-1', signed_in: true })]);
+    render(<ClaudeSubscriptionAccounts provider='codex' />);
+
+    expect(await screen.findByText('settings.codexSubscriptions.title')).toBeInTheDocument();
+    expect(screen.getByText('settings.codexSubscriptions.loginCommand')).toBeInTheDocument();
+    fireEvent.click(poolSwitch());
+    await waitFor(() => expect(codexUpdate).toHaveBeenCalledWith({ id: 'cx-1', in_pool: true }));
+    expect(list).not.toHaveBeenCalled();
+    expect(update).not.toHaveBeenCalled();
   });
 });

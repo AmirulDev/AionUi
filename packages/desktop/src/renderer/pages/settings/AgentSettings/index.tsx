@@ -14,6 +14,7 @@ const AgentSettings: React.FC = () => {
     <SettingsPageWrapper>
       <AgentModalContent />
       <ClaudeSubscriptionAccounts />
+      <ClaudeSubscriptionAccounts provider='codex' />
     </SettingsPageWrapper>
   );
 };

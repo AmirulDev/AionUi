@@ -1431,5 +1431,13 @@
     "signedIn": "وارد شده",
     "notSignedIn": "وارد نشده",
     "poolNeedsSignIn": "پیش از افزودن این حساب به مجموعه جایگزینی، وارد آن شوید."
+  },
+  "codexSubscriptions": {
+    "title": "حساب‌های اشتراک Codex",
+    "description": "پروفایل‌های ورود جداگانه Codex CLI (طرح‌های ChatGPT) بسازید. AionCore برای جلسه‌های جدید Codex از نخستین پروفایل فعال در مخزن استفاده می‌کند و وقتی حسابی به سقف مصرف خود برسد، به پروفایل بعدی می‌رود.",
+    "loginCommand": "CODEX_HOME را روی این پوشه تنظیم کنید و سپس codex login را در ترمینال اجرا کنید.",
+    "loadFailed": "بارگیری حساب‌های Codex ممکن نشد",
+    "saveFailed": "ذخیره حساب Codex ممکن نشد",
+    "deleteFailed": "حذف حساب Codex ممکن نشد"
   }
 }

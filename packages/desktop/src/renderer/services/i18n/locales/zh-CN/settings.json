@@ -1432,5 +1432,13 @@
     "signedIn": "已登录",
     "notSignedIn": "未登录",
     "poolNeedsSignIn": "请先登录此账号，再将其加入切换池。"
+  },
+  "codexSubscriptions": {
+    "title": "Codex 订阅账号",
+    "description": "创建相互隔离的 Codex CLI 登录配置（ChatGPT 套餐）。AionCore 会为新的 Codex 会话使用池中第一个已启用的配置，并在账号达到用量上限时切换到下一个。",
+    "loginCommand": "将 CODEX_HOME 设置为此文件夹，然后在终端中运行 codex login。",
+    "loadFailed": "无法加载 Codex 账号",
+    "saveFailed": "无法保存 Codex 账号",
+    "deleteFailed": "无法删除 Codex 账号"
   }
 }

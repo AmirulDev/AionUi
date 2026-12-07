@@ -1433,5 +1433,13 @@
     "signedIn": "サインイン済み",
     "notSignedIn": "未サインイン",
     "poolNeedsSignIn": "切り替えプールに追加する前に、このアカウントにサインインしてください。"
+  },
+  "codexSubscriptions": {
+    "title": "Codex サブスクリプションアカウント",
+    "description": "分離された Codex CLI のログインプロファイル（ChatGPT プラン）を作成します。AionCore は新しい Codex セッションにプール内で最初に有効なプロファイルを使い、アカウントが使用量の上限に達すると次のプロファイルに切り替えます。",
+    "loginCommand": "CODEX_HOME をこのフォルダーに設定してから、ターミナルで codex login を実行してください。",
+    "loadFailed": "Codex アカウントを読み込めませんでした",
+    "saveFailed": "Codex アカウントを保存できませんでした",
+    "deleteFailed": "Codex アカウントを削除できませんでした"
   }
 }

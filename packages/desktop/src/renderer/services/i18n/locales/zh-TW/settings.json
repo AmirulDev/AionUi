@@ -1433,5 +1433,13 @@
     "signedIn": "已登入",
     "notSignedIn": "未登入",
     "poolNeedsSignIn": "請先登入此帳號，再將其加入切換池。"
+  },
+  "codexSubscriptions": {
+    "title": "Codex 訂閱帳號",
+    "description": "建立彼此隔離的 Codex CLI 登入設定（ChatGPT 方案）。AionCore 會為新的 Codex 工作階段使用池中第一個已啟用的設定，並在帳號達到用量上限時切換到下一個。",
+    "loginCommand": "將 CODEX_HOME 設定為此資料夾，然後在終端機中執行 codex login。",
+    "loadFailed": "無法載入 Codex 帳號",
+    "saveFailed": "無法儲存 Codex 帳號",
+    "deleteFailed": "無法刪除 Codex 帳號"
   }
 }

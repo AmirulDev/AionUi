@@ -1434,5 +1434,13 @@
     "signedIn": "Conectada",
     "notSignedIn": "Não conectada",
     "poolNeedsSignIn": "Entre nesta conta antes de adicioná-la ao grupo de alternância."
+  },
+  "codexSubscriptions": {
+    "title": "Contas de assinatura do Codex",
+    "description": "Crie perfis de login isolados do Codex CLI (planos do ChatGPT). O AionCore usa o primeiro perfil ativado do pool para novas sessões do Codex e muda para o próximo quando uma conta atinge seu limite de uso.",
+    "loginCommand": "Defina CODEX_HOME para esta pasta e execute codex login no seu terminal.",
+    "loadFailed": "Não foi possível carregar as contas do Codex",
+    "saveFailed": "Não foi possível salvar a conta do Codex",
+    "deleteFailed": "Não foi possível excluir a conta do Codex"
   }
 }

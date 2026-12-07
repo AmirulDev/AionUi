@@ -1139,6 +1139,20 @@ export const claudeSubscriptions = {
   delete: httpDelete<void, { id: string }>((p) => `/api/claude-subscriptions/accounts/${p.id}`),
 };
 
+/** Codex CLI account pool: same API and account shape as the Claude pool. */
+export const codexSubscriptions = {
+  list: httpGet<ClaudeSubscriptionAccount[], void>('/api/codex-subscriptions/accounts'),
+  create: httpPost<ClaudeSubscriptionAccount, { label: string }>('/api/codex-subscriptions/accounts'),
+  update: httpPatch<ClaudeSubscriptionAccount, { id: string; label?: string; in_pool?: boolean; enabled?: boolean }>(
+    (p) => `/api/codex-subscriptions/accounts/${p.id}`,
+    (p) => {
+      const { id: _id, ...body } = p;
+      return body;
+    }
+  ),
+  delete: httpDelete<void, { id: string }>((p) => `/api/codex-subscriptions/accounts/${p.id}`),
+};
+
 // ---------------------------------------------------------------------------
 // ACP Conversation — routed to /api/agents/* + conversation routes
 // ---------------------------------------------------------------------------

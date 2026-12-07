@@ -10,8 +10,32 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import type { ClaudeSubscriptionAccount } from '@/common/adapter/ipcBridge';
 
-const ClaudeSubscriptionAccounts: React.FC = () => {
+type Props = {
+  /** Which CLI's login pool to manage. */
+  provider?: 'claude' | 'codex';
+};
+
+const ClaudeSubscriptionAccounts: React.FC<Props> = ({ provider = 'claude' }) => {
   const { t } = useTranslation();
+  const api = provider === 'codex' ? ipcBridge.codexSubscriptions : ipcBridge.claudeSubscriptions;
+  const text =
+    provider === 'codex'
+      ? {
+          title: t('settings.codexSubscriptions.title'),
+          description: t('settings.codexSubscriptions.description'),
+          loginCommand: t('settings.codexSubscriptions.loginCommand'),
+          loadFailed: t('settings.codexSubscriptions.loadFailed'),
+          saveFailed: t('settings.codexSubscriptions.saveFailed'),
+          deleteFailed: t('settings.codexSubscriptions.deleteFailed'),
+        }
+      : {
+          title: t('settings.claudeSubscriptions.title'),
+          description: t('settings.claudeSubscriptions.description'),
+          loginCommand: t('settings.claudeSubscriptions.loginCommand'),
+          loadFailed: t('settings.claudeSubscriptions.loadFailed'),
+          saveFailed: t('settings.claudeSubscriptions.saveFailed'),
+          deleteFailed: t('settings.claudeSubscriptions.deleteFailed'),
+        };
   const [accounts, setAccounts] = useState<ClaudeSubscriptionAccount[]>([]);
   const [label, setLabel] = useState('');
   const [loading, setLoading] = useState(false);
@@ -19,13 +43,13 @@ const ClaudeSubscriptionAccounts: React.FC = () => {
   const refresh = useCallback(async () => {
     setLoading(true);
     try {
-      setAccounts(await ipcBridge.claudeSubscriptions.list.invoke());
+      setAccounts(await api.list.invoke());
     } catch {
-      Message.error(t('settings.claudeSubscriptions.loadFailed'));
+      Message.error(text.loadFailed);
     } finally {
       setLoading(false);
     }
-  }, [t]);
+  }, [api, text.loadFailed]);
 
   useEffect(() => {
     void refresh();
@@ -41,29 +65,29 @@ const ClaudeSubscriptionAccounts: React.FC = () => {
     const nextLabel = label.trim();
     if (!nextLabel) return;
     try {
-      await ipcBridge.claudeSubscriptions.create.invoke({ label: nextLabel });
+      await api.create.invoke({ label: nextLabel });
       setLabel('');
       await refresh();
     } catch {
-      Message.error(t('settings.claudeSubscriptions.saveFailed'));
+      Message.error(text.saveFailed);
     }
   };
 
   const updateAccount = async (account: ClaudeSubscriptionAccount, patch: { enabled?: boolean; in_pool?: boolean }) => {
     try {
-      await ipcBridge.claudeSubscriptions.update.invoke({ id: account.id, ...patch });
+      await api.update.invoke({ id: account.id, ...patch });
       await refresh();
     } catch {
-      Message.error(t('settings.claudeSubscriptions.saveFailed'));
+      Message.error(text.saveFailed);
     }
   };
 
   const deleteAccount = async (account: ClaudeSubscriptionAccount) => {
     try {
-      await ipcBridge.claudeSubscriptions.delete.invoke({ id: account.id });
+      await api.delete.invoke({ id: account.id });
       await refresh();
     } catch {
-      Message.error(t('settings.claudeSubscriptions.deleteFailed'));
+      Message.error(text.deleteFailed);
     }
   };
 
@@ -71,8 +95,8 @@ const ClaudeSubscriptionAccounts: React.FC = () => {
     <Card className='mt-4'>
       <Space direction='vertical' size='medium' className='w-full'>
         <div>
-          <Typography.Title heading={6}>{t('settings.claudeSubscriptions.title')}</Typography.Title>
-          <Typography.Paragraph>{t('settings.claudeSubscriptions.description')}</Typography.Paragraph>
+          <Typography.Title heading={6}>{text.title}</Typography.Title>
+          <Typography.Paragraph>{text.description}</Typography.Paragraph>
         </div>
         <Space>
           <Input
@@ -97,7 +121,7 @@ const ClaudeSubscriptionAccounts: React.FC = () => {
                     : t('settings.claudeSubscriptions.notSignedIn')}
                 </Typography.Text>
               </Space>
-              <Typography.Text type='secondary'>{t('settings.claudeSubscriptions.loginCommand')}</Typography.Text>
+              <Typography.Text type='secondary'>{text.loginCommand}</Typography.Text>
               <Typography.Text code copyable>
                 {account.profile_directory}
               </Typography.Text>

@@ -1431,5 +1431,13 @@
     "signedIn": "Connecté",
     "notSignedIn": "Non connecté",
     "poolNeedsSignIn": "Connectez-vous à ce compte avant de l'ajouter au pool de basculement."
+  },
+  "codexSubscriptions": {
+    "title": "Comptes d'abonnement Codex",
+    "description": "Créez des profils de connexion Codex CLI isolés (forfaits ChatGPT). AionCore utilise le premier profil activé du pool pour les nouvelles sessions Codex et passe au suivant lorsqu'un compte atteint sa limite d'utilisation.",
+    "loginCommand": "Définissez CODEX_HOME sur ce dossier, puis exécutez codex login dans votre terminal.",
+    "loadFailed": "Impossible de charger les comptes Codex",
+    "saveFailed": "Impossible d'enregistrer le compte Codex",
+    "deleteFailed": "Impossible de supprimer le compte Codex"
   }
 }

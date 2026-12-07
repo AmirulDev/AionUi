@@ -1431,5 +1431,13 @@
     "signedIn": "Sesión iniciada",
     "notSignedIn": "Sin sesión iniciada",
     "poolNeedsSignIn": "Inicia sesión en esta cuenta antes de añadirla al grupo de cambio."
+  },
+  "codexSubscriptions": {
+    "title": "Cuentas de suscripción de Codex",
+    "description": "Crea perfiles de inicio de sesión aislados de Codex CLI (planes de ChatGPT). AionCore usa el primer perfil habilitado del grupo para las nuevas sesiones de Codex y cambia al siguiente cuando una cuenta alcanza su límite de uso.",
+    "loginCommand": "Establece CODEX_HOME en esta carpeta y luego ejecuta codex login en tu terminal.",
+    "loadFailed": "No se pudieron cargar las cuentas de Codex",
+    "saveFailed": "No se pudo guardar la cuenta de Codex",
+    "deleteFailed": "No se pudo eliminar la cuenta de Codex"
   }
 }

@@ -1431,5 +1431,13 @@
     "signedIn": "Oturum açık",
     "notSignedIn": "Oturum açılmadı",
     "poolNeedsSignIn": "Geçiş havuzuna eklemeden önce bu hesapta oturum açın."
+  },
+  "codexSubscriptions": {
+    "title": "Codex abonelik hesapları",
+    "description": "Yalıtılmış Codex CLI oturum açma profilleri (ChatGPT planları) oluşturun. AionCore, yeni Codex oturumları için havuzdaki ilk etkin profili kullanır ve bir hesap kullanım sınırına ulaştığında bir sonrakine geçer.",
+    "loginCommand": "CODEX_HOME değişkenini bu klasöre ayarlayın, ardından terminalinizde codex login komutunu çalıştırın.",
+    "loadFailed": "Codex hesapları yüklenemedi",
+    "saveFailed": "Codex hesabı kaydedilemedi",
+    "deleteFailed": "Codex hesabı silinemedi"
   }
 }
